@@ -2,8 +2,7 @@
 **Decides every 30 minutes when a grid battery should charge, discharge or hold, from live GB electricity market data
 (Elexon), and explains why.** Built at OxHack 26 for the HRT challenge: Best use of Data for Predictions & Decision Making.
 
-Live app: ( https://lnkd.in/eNrGuyhZ)
-
+Live app: [GridMind · Streamlit](https://oxhacks26gridmind-3gx6nbtcfqxgrzmn8zfxsg.streamlit.app/)
 ## Results on 78 unseen days (real Elexon data, 07 Aug to 23 Oct 2026)
 - Simulated margin GBP 543,591 vs GBP 119,263 for a fixed timetable (+356%); market-price forecast with the same optimiser: GBP 494,245
 - 32% of the perfect-hindsight maximum; losing days 21% vs 42% for the fixed timetable
